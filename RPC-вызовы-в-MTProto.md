@@ -1,5 +1,6 @@
 Скопировано отсюда 
 https://medium.com/programming-world/rpc-mtproto-d19e93baca4c
+Автор: Александр Рулёв
 
 RPC-вызовы в MTProto
 Повышенной безопасности
